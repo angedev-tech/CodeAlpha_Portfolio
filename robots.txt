@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://angedev-tech.github.io/CodeAlpha_Portfolio/sitemap.xml
