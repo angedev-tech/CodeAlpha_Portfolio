@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelo Koffi – Développeur web front-end</title>
+<meta name="description" content="Portfolio d’Angelo Koffi, développeur web front-end à Lomé : compétences, projets, certificats et contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="nav">
+  <a href="#accueil" class="logo"><img src="assets/logo-angelo.jpg" alt="">AngeDev<span>.tech</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav>
+    <a href="#apropos">À propos</a>
+    <a href="#services">Services</a><a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#cv">Parcours</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" aria-label="Changer de thème">◐</button>
+  </nav>
+</header>
+
+<main>
+  <section id="accueil" class="hero">
+    <div class="intro"><p class="hello">Lomé, Togo · Ouvert aux collaborations</p>
+    <h1 class="name" aria-label="Angelo Koffi"><span>Angelo</span> <span>Koffi</span></h1>
+    <p class="role">Développeur web front-end<br>Je crée des sites <span id="typed"></span><i class="caret"></i></p>
+    <div class="cta">
+      <a class="btn primary" href="#projets">Voir mes projets</a>
+      <a class="btn" href="#contact">Me contacter</a></div></div><div class="portrait"><img src="assets/portrait-angelo.jpg" alt="Angelo Koffi" fetchpriority="high">
+    </div>
+  </section>
+
+  <section id="apropos" class="reveal">
+    <h2>À propos</h2>
+    <div class="about">
+      <p>Je m’appelle Angélo Koffi Edemnawo, développeur web front-end en formation à Lomé, au Togo. Je construis des interfaces claires, accessibles et pensées d’abord pour le mobile.</p>
+      <p>Mes projets vont d’un forum pour jeunes francophones à un site de pâtisserie et à une plateforme pour apprendre Solana. Je continue d’approfondir JavaScript et je suis ouvert aux collaborations.</p>
+      <ul class="facts">
+        <li><b>4</b> projets en ligne</li>
+        <li><b>4</b> certificats et attestations</li>
+        <li><b>5</b> langues dans Solana Academy</li>
+      </ul>
+    </div>
+  </section>
+
+    <section id="services" class="reveal">
+    <h2>Mes services</h2>
+    <div class="offers">
+      <article><small>01</small><h3>Sites vitrines</h3><p>Je présente ton activité, tes réalisations et les moyens de te contacter sur un site adapté au mobile.</p></article>
+      <article><small>02</small><h3>Landing pages</h3><p>Je crée une page dédiée à ton offre pour faciliter les inscriptions ou les demandes de devis.</p></article>
+      <article><small>03</small><h3>Intégration web</h3><p>Je transforme tes maquettes en pages HTML, CSS et JavaScript utilisables au clavier et sur écran tactile.</p></article>
+    </div>
+  </section><section id="competences" class="reveal">
+    <h2>Compétences</h2>
+    <div class="skills">
+      <div class="skill" data-level="90"><span>HTML</span><div class="bar"><i></i></div><em>90 %</em></div>
+      <div class="skill" data-level="85"><span>CSS</span><div class="bar"><i></i></div><em>85 %</em></div>
+      <div class="skill" data-level="70"><span>JavaScript</span><div class="bar"><i></i></div><em>70 %</em></div>
+      <div class="skill" data-level="60"><span>Git / GitHub</span><div class="bar"><i></i></div><em>60 %</em></div>
+      <div class="skill" data-level="50"><span>Solana / Rust</span><div class="bar"><i></i></div><em>50 %</em></div>
+    </div>
+  </section>
+
+  <section id="projets" class="reveal">
+    <h2>Projets</h2>
+    <div class="projects">
+      <article class="card" data-tilt>
+        <div class="thumb img-yc"></div>
+        <h3>Youth Connect</h3>
+        <p>Forum communautaire pour jeunes francophones : poser des questions, partager des ressources et développer des compétences numériques.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+        <a href="https://youth-connect-eight.vercel.app/" target="_blank" rel="noopener">Voir le site</a>
+      </article>
+      <article class="card" data-tilt>
+        <div class="thumb img-sol" aria-hidden="true">Solana Academy</div>
+        <h3>Solana Academy</h3>
+        <p>Parcours interactif en 10 missions pour apprendre Solana sur Devnet, disponible en 5 langues.</p>
+        <p class="tags">Web3 · Solana · Rust</p>
+        <a href="https://solana-academy-mu.vercel.app/" target="_blank" rel="noopener">Voir le site</a>
+      </article>
+      <article class="card" data-tilt>
+        <div class="thumb img-del"></div>
+        <h3>Délicia’s Délices</h3>
+        <p>Site vitrine d’une pâtisserie de Lomé : produits, services, galerie et commande sur WhatsApp.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+        <a href="https://delicias-delices.vercel.app/" target="_blank" rel="noopener">Voir le site</a>
+      </article>
+      <article class="card" data-tilt>
+        <div class="thumb t1"></div>
+        <h3>Portfolio Angedev.tech</h3>
+        <p>Mon site vitrine : compétences, services, certificats, parcours et demande de projet.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+        <a href="https://ange-dev-tech.vercel.app/" target="_blank" rel="noopener">Voir le site</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="cv" class="reveal">
+    <h2>Parcours et certifications</h2>
+    <ol class="timeline">
+      <li><time>En cours</time><b>Développeur web front-end en formation</b><span>HTML, CSS, JavaScript, interfaces responsive</span></li>
+      <li><time>Certificat</time><b>Conception web responsive</b><span>freeCodeCamp <a class='proof' href='assets/freecodecamp.png' target='_blank' rel='noopener' aria-label='Voir le document freeCodeCamp'>Voir</a></span></li>
+      <li><time>Certificat</time><b>Full-Stack Development 101 <a class='proof' href='assets/simplilearn-full-stack.png' target='_blank' rel='noopener' aria-label='Voir le document Full-Stack Development 101'>Voir</a></b><span>Simplilearn SkillUp</span></li>
+      <li><time>Certificat</time><b>GitHub Copilot Fundamentals <a class='proof' href='assets/github-copilot-fundamentals.png' target='_blank' rel='noopener' aria-label='Voir le document GitHub Copilot Fundamentals'>Voir</a></b><span>Simplilearn SkillUp</span></li>
+      <li><time>Attestation</time><b>Fin de parcours</b><span>The Hacking Project <a class='proof' href='assets/hacking-project.png' target='_blank' rel='noopener' aria-label='Voir le document The Hacking Project'>Voir</a></span></li>
+    </ol>
+    <!-- <a class="btn primary" href="cv.pdf" download>Télécharger mon CV (PDF)</a> -->
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <p class="lead">Un projet de site, une collaboration, une opportunité ? Écris-moi.</p>
+    <form id="form">
+      <label>Nom <input name="nom" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Message <textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Préparer le message</button>
+      <p id="status" role="status"></p>
+    </form>
+    <p class="links"><a href="mailto:edemnawokoffiangelo@email.com">edemnawokoffiangelo@email.com</a> <a href="tel:+22892603558">+228 92 60 35 58</a> <a href="https://x.com/Ange_Dev0" target="_blank" rel="noopener">X (Twitter)</a></p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Angelo Koffi. Fait à Lomé avec HTML, CSS et JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
