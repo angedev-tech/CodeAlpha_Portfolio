@@ -378,7 +378,7 @@ function render() {
   pauseLabel();
   label($("#close"), "Fermer|Close");
   $("#social").innerHTML =
-    `<a href="${github}" aria-label="GitHub">${tool(5)}</a><a href="https://x.com/Ange_Dev0" aria-label="X">${icon("x")}</a><a href="mailto:${email}" aria-label="E-mail">${icon("mail")}</a>${linkedin ? external(linkedin, "LinkedIn") : ""}`;
+    `<a href="${github}" aria-label="GitHub">${tool(5)}</a><a href="https://x.com/Ange_Dev0" aria-label="X">${icon("x")}</a><a href="mailto:${email}" aria-label="E-mail">${icon("mail")}</a>${linkedin ? '<a href="' + linkedin + '" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><circle cx="4.5" cy="4.5" r="2.2"/><path d="M2.5 8h4v13h-4zM9 8h3.8v1.8c.8-1.4 2.2-2.2 4.1-2.2 3.6 0 4.6 2.4 4.6 6V21h-4v-6.9c0-1.8-.3-3-2.1-3-2 0-2.4 1.5-2.4 3.2V21H9z"/></svg></a>' : ""}`;
   $("#stats").innerHTML = [projects.length, certificates.length, tools.length]
     .map(
       (n, i) =>

@@ -37,7 +37,7 @@ Open the repository folder in VS Code and use **Open with Live Server** on `inde
 | assets/ | Original documents, portrait, screenshots, WebP previews, SVG icons, fonts and credits |
 | robots.txt, sitemap.xml | Published site location |
 
-Keep paths relative for GitHub Pages. Project order in `data.js` matches the site URLs and numbered screenshots. The LinkedIn link stays hidden until a real profile URL is configured.
+Keep paths relative for GitHub Pages. Project order in `data.js` matches the site URLs and numbered screenshots.
 
 ## Design and accessibility
 
@@ -49,6 +49,6 @@ Separating content from interaction logic made it possible to switch languages w
 
 ## Author and credits
 
-Angélo Koffi EDEMNAWO · Lomé, Togo · [GitHub](https://github.com/angedev-tech) · [Personal website](https://ange-dev-tech.vercel.app/)
+Angélo Koffi EDEMNAWO · Lomé, Togo · [GitHub](https://github.com/angedev-tech) · [LinkedIn](https://www.linkedin.com/in/koffi-angélo-edemnawo-861206448/) · [Personal website](https://ange-dev-tech.vercel.app/)
 
 CodeAlpha front-end internship project. Screenshots show public project pages. Credentials come from freeCodeCamp, Simplilearn SkillUp The Hacking Project, Hacktoberfest and Dev3pack. Technology icons by [Devicon](https://github.com/devicons/devicon). Inter, Space Grotesk and JetBrains Mono distributed through Fontsource. See the corresponding license files in `assets/`.

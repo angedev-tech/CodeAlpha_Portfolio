@@ -1,5 +1,5 @@
 ﻿// Each pair contains the French and English versions of the same content.
-const linkedin = "";
+const linkedin = "https://www.linkedin.com/in/koffi-angélo-edemnawo-861206448/";
 const email = "edemnawokoffiangelo@email.com";
 const github = "https://github.com/angedev-tech";
 const sites = [
