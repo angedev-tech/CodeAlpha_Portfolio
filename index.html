@@ -1,176 +1,283 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Angelo Koffi | Développeur web front-end à Lomé</title>
-  <meta name="description" content="Portfolio d’Angelo Koffi, développeur web front-end à Lomé. Découvrez ses projets, compétences, parcours et moyens de contact.">
-  <meta name="theme-color" content="#3557e8">
-  <link rel="canonical" href="https://angedev-tech.github.io/CodeAlpha_Portfolio/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Angelo Koffi | Développeur web front-end">
-  <meta property="og:description" content="Interfaces web accessibles, rapides et adaptées au mobile. Découvrez mes projets front-end.">
-  <meta property="og:url" content="https://angedev-tech.github.io/CodeAlpha_Portfolio/">
-  <meta property="og:image" content="https://angedev-tech.github.io/CodeAlpha_Portfolio/assets/portrait-angelo-600.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Angelo Koffi | Développeur web front-end">
-  <meta name="twitter:description" content="Interfaces web accessibles, rapides et adaptées au mobile.">
-  <meta name="twitter:image" content="https://angedev-tech.github.io/CodeAlpha_Portfolio/assets/portrait-angelo-600.jpg">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Angelo Koffi",
-    "url": "https://angedev-tech.github.io/CodeAlpha_Portfolio/",
-    "jobTitle": "Développeur web front-end",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Lomé",
-      "addressCountry": "TG"
-    },
-    "sameAs": [
-      "https://github.com/angedev-tech",
-      "https://x.com/Ange_Dev0"
-    ]
-  }
-  </script>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
-  <div id="progress" aria-hidden="true"></div>
-
-  <header class="nav" aria-label="En-tête">
-    <a class="brand" href="#accueil" aria-label="AngeDev.tech — accueil">
-      <img src="assets/logo-angelo.jpg" width="38" height="38" alt="">
-      <span>AngeDev<span class="brand-accent">.tech</span></span>
-    </a>
-    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-navigation">
-      <span></span><span></span>
-    </button>
-    <nav id="primary-navigation" aria-label="Navigation principale">
-      <a href="#apropos">À propos</a>
-      <a href="#projets">Projets</a>
-      <a href="#competences">Compétences</a>
-      <a href="#cv">Parcours</a>
-      <a href="#contact">Contact</a>
-      <button id="theme" type="button" aria-label="Activer le thème sombre" aria-pressed="false">
-        <span aria-hidden="true">◐</span>
-      </button>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section id="accueil" class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="availability"><span aria-hidden="true"></span>Lomé, Togo · À la recherche d’un stage ou d’un premier poste</p>
-        <h1 id="hero-title" class="name">Angelo <span>Koffi</span></h1>
-        <p class="role">Développeur web front-end</p>
-        <p class="promise">Je transforme des maquettes en interfaces web <strong>rapides, accessibles et adaptées au mobile.</strong></p>
-        <div class="cta">
-          <a class="button button-primary" href="#projets">Voir mes projets</a>
-          <a class="button" href="#contact">Me contacter</a>
+﻿<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Angélo Koffi EDEMNAWO | Développeur Web Front-End au Togo</title>
+    <meta
+      name="description"
+      content="Découvrez le portfolio d’Angélo Koffi EDEMNAWO, développeur web front-end basé à Lomé, spécialisé dans les interfaces modernes, accessibles et responsives."
+    />
+    <meta name="author" content="Angélo Koffi EDEMNAWO" />
+    <meta name="theme-color" content="#070B14" />
+    <link
+      rel="canonical"
+      href="https://angedev-tech.github.io/CodeAlpha_Portfolio/"
+    />
+    <link rel="icon" href="assets/mark.png" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://angedev-tech.github.io/CodeAlpha_Portfolio/"
+    />
+    <meta
+      property="og:title"
+      content="Angélo Koffi EDEMNAWO | Développeur Web Front-End au Togo"
+    />
+    <meta
+      property="og:description"
+      content="Découvrez le portfolio d’Angélo Koffi EDEMNAWO, développeur web front-end basé à Lomé, spécialisé dans les interfaces modernes, accessibles et responsives."
+    />
+    <meta
+      property="og:image"
+      content="https://angedev-tech.github.io/CodeAlpha_Portfolio/assets/share.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://angedev-tech.github.io/CodeAlpha_Portfolio/assets/share.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Angélo Koffi EDEMNAWO",
+        "url": "https://angedev-tech.github.io/CodeAlpha_Portfolio/",
+        "image": "https://angedev-tech.github.io/CodeAlpha_Portfolio/assets/portrait-angelo-600.jpg",
+        "jobTitle": "Développeur web front-end en formation",
+        "sameAs": ["https://github.com/angedev-tech", "https://x.com/Ange_Dev0"]
+      }
+    </script>
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "light")
+          document.documentElement.dataset.theme = "light";
+      } catch {}
+    </script>
+    <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+    <div id="progress"></div>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="#accueil"
+          ><img
+            src="assets/mark.png"
+            width="46"
+            height="36"
+            alt=""
+          />AngeDev<span>.tech</span></a
+        >
+        <nav id="menu"></nav>
+        <div class="actions">
+          <button id="lang">FR / EN</button>
+          <button id="theme" aria-label="Thème"></button>
+          <a class="btn solid" href="#contact"
+            ><span data-en="Let’s talk">Collaborons</span></a
+          >
+          <button
+            id="burger"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Menu"
+          ></button>
         </div>
       </div>
-
-      <a class="hero-project" href="https://youth-connect-eight.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Youth Connect dans une nouvelle fenêtre">
-        <span class="project-label">Projet principal</span>
-        <img src="assets/youthconnect-1400.jpg" width="1400" height="685" alt="Aperçu du forum communautaire Youth Connect" fetchpriority="high" decoding="async">
-        <span class="hero-project-footer">
-          <b>Youth Connect</b>
-          <span>HTML · CSS · JavaScript <span aria-hidden="true">↗</span></span>
-        </span>
-      </a>
-    </section>
-
-    <section id="apropos" aria-labelledby="about-title">
-      <div class="section-heading">
-        <p class="eyebrow">À propos</p>
-        <h2 id="about-title">Un profil qui construit aussi bien qu’il explique</h2>
+    </header>
+    <main id="main">
+      <section id="accueil">
+        <div class="wrap hero">
+          <div>
+            <div class="meta">
+              <span data-en="Open to collaboration"
+                >Ouvert aux collaborations</span
+              >
+              <span id="location">Lomé, Togo</span>
+            </div>
+            <p class="hello" data-en="Hi, I’m">Bonjour, je suis</p>
+            <h1>Angélo Koffi<br /><span>EDEMNAWO</span></h1>
+            <strong data-en="Front-End Web Developer"
+              >Développeur Web Front-End</strong
+            >
+            <p
+              data-en="I build modern, accessible websites that adapt to every screen. As a front-end intern at CodeAlpha, I’m deepening my JavaScript skills on the path to full-stack development."
+            >
+              Je conçois des interfaces web modernes, accessibles et adaptées à
+              tous les écrans. En stage front-end chez CodeAlpha, j’approfondis
+              JavaScript pour évoluer vers le développement full-stack.
+            </p>
+            <div class="actions">
+              <a class="btn solid" href="#projets"
+                ><span data-en="Explore my work">Découvrir mes projets</span></a
+              ><a class="btn" href="#contact"
+                ><span data-en="Work with me">Collaborer avec moi</span></a
+              >
+            </div>
+            <div id="social" class="actions"></div>
+          </div>
+          <div class="portrait">
+            <img
+              src="assets/portrait-angelo-600.jpg"
+              srcset="
+                assets/portrait-angelo-600.jpg 600w,
+                assets/portrait-angelo.webp    960w
+              "
+              sizes="(max-width:600px) 64vw, 460px"
+              width="600"
+              height="600"
+              fetchpriority="high"
+              alt="Angélo Koffi EDEMNAWO"
+            />
+            <div id="badges" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+      <div class="strip">
+        <div class="wrap row">
+          <button id="pause">Ⅱ</button>
+          <div class="mask"><div id="belt"></div></div>
+        </div>
       </div>
-      <div class="about-grid">
-        <p class="about-lead">Je suis Angelo Koffi Edemnawo, développeur web front-end en formation à Lomé, au Togo.</p>
+      <section class="wrap split" id="apropos">
         <div>
-          <p>Je construis des interfaces claires, accessibles et pensées d’abord pour les petits écrans. Je développe actuellement mes bases en JavaScript et dans les outils qui permettent de livrer, vérifier et partager du code.</p>
-          <p>Mes réalisations couvrent un forum communautaire, une plateforme d’apprentissage Solana et des sites vitrines destinés au web réel.</p>
+          <small data-en="About me">À propos de moi</small>
+          <h2 data-en="Build, learn and share.">
+            Construire, apprendre et partager.
+          </h2>
+          <div id="stats"></div>
         </div>
-      </div>
-      <div class="proof-links" aria-label="Profils professionnels">
-        <a href="https://github.com/angedev-tech" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://x.com/Ange_Dev0" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section id="projets" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <p class="eyebrow">Réalisations</p>
-        <h2 id="projects-title">Des projets publics, avec une preuve visible</h2>
-      </div>
-      <div id="project-grid" class="projects"></div>
-    </section>
-
-    <section id="competences" aria-labelledby="skills-title">
-      <div class="section-heading">
-        <p class="eyebrow">Compétences</p>
-        <h2 id="skills-title">Les outils reliés aux projets qui les utilisent</h2>
-      </div>
-      <div class="skills" id="skills"></div>
-    </section>
-
-    <section id="cv" aria-labelledby="cv-title">
-      <div class="section-heading">
-        <p class="eyebrow">Parcours</p>
-        <h2 id="cv-title">Formation et preuves attestées</h2>
-      </div>
-      <ol class="timeline" id="timeline"></ol>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-title">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contact-title">Parlons de votre besoin</h2>
-      </div>
-      <p class="lead">Vous recrutez ou avez un projet de site web ? Indiquez votre demande ci-dessous.</p>
-      <form id="contact-form" novalidate>
-        <div class="honeypot" aria-hidden="true">
-          <label>Ne pas remplir <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <div>
+          <p
+            data-en="I’m Angélo Koffi EDEMNAWO, a front-end developer in training based in Lomé, Togo. My first HTML and CSS pages taught me to pay attention to details like how a heading wraps on a phone."
+          >
+            Je m’appelle Angélo Koffi EDEMNAWO, développeur front-end en
+            formation à Lomé, au Togo. Mes premières pages en HTML et CSS m’ont
+            appris à soigner les détails, jusqu’au retour à la ligne d’un titre
+            sur téléphone.
+          </p>
+          <p
+            data-en="Today, I use JavaScript to make interfaces respond to people’s choices, from filtering photos to browsing certificates. I want to learn how to build the services behind those interfaces too."
+          >
+            Aujourd’hui, j’utilise JavaScript pour rendre une galerie filtrable
+            ou permettre de feuilleter des certificats. À terme, je veux aussi
+            savoir construire les services qui alimentent ces interfaces.
+          </p>
+          <p
+            class="tags"
+            data-en="Curiosity · Precision · Creativity · Continuous learning · Teamwork · Attention to detail"
+          >
+            Curiosité · Rigueur · Créativité · Apprentissage continu ·
+            Collaboration · Attention aux détails
+          </p>
+          <a href="#services" data-en="Explore my services"
+            >Découvrir mes services</a
+          >
         </div>
-        <div class="field">
-          <label for="name">Nom</label>
-          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
-          <p class="field-error" id="name-error"></p>
+      </section>
+      <section id="projets" class="wrap">
+        <small data-en="Ideas turned into web solutions"
+          >Des idées transformées en solutions web</small
+        >
+        <h2 data-en="Selected work">Mes réalisations</h2>
+        <div class="actions" id="filters"></div>
+        <div class="grid" id="projects"></div>
+      </section>
+      <section class="wrap" id="competences">
+        <h2 data-en="Skills">Compétences</h2>
+        <div id="skills"></div>
+      </section>
+      <section class="wrap" id="certifications">
+        <h2 data-en="Certificates & credentials">
+          Certifications &amp; Attestations
+        </h2>
+        <div class="grid" id="certs"></div>
+      </section>
+      <section class="wrap split" id="cv">
+        <div>
+          <small>HTML · Full-stack</small>
+          <h2 id="parcours" data-en="My journey">Mon parcours</h2>
         </div>
-        <div class="field">
-          <label for="email">Adresse e-mail</label>
-          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
-          <p class="field-error" id="email-error"></p>
+        <div id="timeline"></div>
+      </section>
+      <section class="wrap" id="services">
+        <h2>Services</h2>
+        <div id="offers"></div>
+      </section>
+      <section id="contact">
+        <div class="wrap split">
+          <div>
+            <small>Contact</small>
+            <h2 data-en="Let’s build something together.">
+              Construisons quelque chose ensemble.
+            </h2>
+            <p
+              data-en="Have an idea, a job opportunity or a web project? I’d love to hear from you."
+            >
+              Vous avez une idée, une opportunité professionnelle ou un projet
+              web ? Je serais heureux d’en discuter avec vous.
+            </p>
+            <div class="actions">
+              <a href="#form" data-service="0" data-en="Pitch a project"
+                >Présenter mon projet</a
+              ><a href="tel:+22892603558" data-en="Call me">Me contacter</a
+              ><a href="https://wa.me/22892603558">WhatsApp</a>
+            </div>
+            <p>
+              <a href="mailto:edemnawokoffiangelo@email.com"
+                >edemnawokoffiangelo@email.com</a
+              >
+            </p>
+            <button id="copy" data-en="Copy email address">
+              Copier l’adresse e-mail
+            </button>
+            <p id="feedback" role="status"></p>
+          </div>
+          <form id="form" novalidate>
+            <label
+              ><span data-en="Full name">Nom complet</span
+              ><input name="nom" autocomplete="name" required maxlength="100"
+            /></label>
+            <label
+              ><span data-en="Email address">Adresse e-mail</span
+              ><input
+                name="email"
+                autocomplete="email"
+                type="email"
+                required
+                maxlength="150"
+            /></label>
+            <label
+              ><span data-en="Enquiry type">Type de demande</span
+              ><select id="request" required></select
+            ></label>
+            <label
+              >Message<textarea
+                name="message"
+                rows="5"
+                maxlength="1200"
+                required
+              ></textarea>
+            </label>
+            <button class="btn solid" data-en="Prepare email">
+              Préparer l’e-mail
+            </button>
+            <div id="status" role="status"></div>
+          </form>
         </div>
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="6" required minlength="20" aria-describedby="message-error"></textarea>
-          <p class="field-error" id="message-error"></p>
-        </div>
-        <button class="button button-primary" type="submit">Préparer le message</button>
-        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="contact-links">
-        <a href="mailto:edemnawokoffiangelo@email.com">Envoyer un e-mail</a>
-        <a href="tel:+22892603558">Appeler <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>© <span id="year"></span> Angelo Koffi · Lomé, Togo</p>
-  </footer>
-
-  <dialog id="certificate-dialog" aria-labelledby="certificate-title">
-    <button class="dialog-close" type="button" aria-label="Fermer la visionneuse">Fermer</button>
-    <h2 id="certificate-title"></h2>
-    <img id="certificate-image" src="" alt="" width="2138" height="1504">
-  </dialog>
-</body>
+      </section>
+    </main>
+    <footer class="wrap"></footer>
+    <dialog aria-labelledby="modalTitle">
+      <button id="close">×</button>
+      <div id="detail"></div>
+    </dialog>
+    <div id="cursor"></div>
+  </body>
 </html>
